@@ -2,9 +2,9 @@
 
 ### Backend Engineer | Cloud & Infrastructure
 
-I build backend systems and production-oriented infrastructure using Python, FastAPI, PostgreSQL, Docker, Linux, and AWS.
+I build backend systems and production-oriented infrastructure, with a focus on reliability, observability, security, and automation.
 
-My work focuses on reliable APIs, asynchronous processing, observability, security, and cloud-native architecture.
+My work spans backend engineering, AWS infrastructure, containerized workloads, reusable CI/CD, asynchronous processing, and distributed systems.
 
 ## Certification
 
@@ -42,35 +42,39 @@ Issued July 2026 · Valid through July 2029 · [Verify credential](https://www.c
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 </p>
 
-> **Current focus:** building production-oriented services with **Go**, advancing in **AWS**, and deepening CI/CD, security, and distributed systems expertise.
+> **Current focus:** backend engineering, AWS infrastructure, reusable CI/CD, observability, reliability, and distributed systems.
 
 ## Featured Projects
 
-### [Relay](https://github.com/Matheus-TecDev/Relay)
+### [Platform Workflows](https://github.com/Matheus-TecDev/platform-workflows)
 
-Event-driven processing platform with Transactional Outbox, RabbitMQ domain workers, progressive retries, DLQ operations, idempotent consumers, distributed tracing, centralized logs, metrics, and alerting.
+Reusable CI/CD workflows for Python APIs and React applications, with centralized security scanning, container publishing, immutable references, and standardized delivery pipelines.
 
-`FastAPI` · `RabbitMQ` · `PostgreSQL` · `Redis` · `OpenTelemetry` · `Prometheus` · `Grafana`
+`GitHub Actions` · `Docker` · `GHCR` · `Trivy` · `Gitleaks` · `CI/CD`
 
 ### [Sentinel](https://github.com/Matheus-TecDev/Sentinel)
 
-Full-stack monitoring platform for APIs and internal services with scheduled health checks, incident tracking, webhook notifications, RBAC, metrics, and centralized logs.
+Monitoring platform for APIs and internal services with scheduled health checks, incident tracking, RBAC, metrics, centralized logs, and containerized infrastructure.
 
-`FastAPI` · `PostgreSQL` · `APScheduler` · `Docker` · `Prometheus` · `Grafana` · `Loki`
+`FastAPI` · `PostgreSQL` · `Docker` · `Prometheus` · `Grafana` · `Loki`
 
-### [TicketOps](https://github.com/Matheus-TecDev/TicketOps)
+### [Relay](https://github.com/Matheus-TecDev/Relay)
 
-Internal service desk platform with role-based ticket workflows, audit trails, comments, attachments, operational dashboards, automated tests, and containerized infrastructure.
+Event-driven processing platform with Transactional Outbox, RabbitMQ workers, progressive retries, DLQ operations, idempotent consumers, distributed tracing, metrics, and alerting.
 
-`FastAPI` · `PostgreSQL` · `React` · `Docker` · `Nginx` · `GitHub Actions`
+`FastAPI` · `RabbitMQ` · `PostgreSQL` · `Redis` · `OpenTelemetry` · `Prometheus`
+
+### [AWS Hybrid Architecture in Practice](https://github.com/Matheus-TecDev/aws-hybrid-architecture-in-practice)
+
+Architecture case study documenting a production-inspired hybrid AWS environment, including network segmentation, reverse proxying, private workloads, database isolation, secure connectivity, and deployment decisions.
+
+`AWS` · `VPC` · `EC2` · `Linux` · `Docker` · `Nginx` · `Networking`
 
 ## GitHub Activity
 
 <p align="center">
   <img src="./profile/stats.svg" alt="Matheus Freire's GitHub statistics" />
 </p>
-
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Matheus-TecDev&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ## Contact
 
