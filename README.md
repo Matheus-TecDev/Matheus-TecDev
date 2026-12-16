@@ -2,9 +2,14 @@
 
 **Backend Software Engineer** focused on Python, FastAPI, and relational databases. I build APIs and integrations for business-critical workflows and work on the AWS infrastructure that runs them.
 
-**AWS Certified Cloud Practitioner** · [Verify credential on Credly](https://www.credly.com/badges/19345c68-45b8-4f0f-ac74-972872d1b79d/public_url)
+<a href="https://www.credly.com/badges/19345c68-45b8-4f0f-ac74-972872d1b79d/public_url"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="96" height="96" align="left" alt="Official AWS Certified Cloud Practitioner badge"></a>
+
+**AWS Certified Cloud Practitioner**  
+[Verify credential on Credly](https://www.credly.com/badges/19345c68-45b8-4f0f-ac74-972872d1b79d/public_url)
 
 [LinkedIn](https://www.linkedin.com/in/matheusfreiredev/) · [Portfolio](https://portfolio-matheus-freire.vercel.app/) · [Email](mailto:matheus.tecnodev@gmail.com)
+
+<br clear="left">
 
 ## Selected work
 
@@ -52,17 +57,31 @@ A sanitized, documentation-only study of network boundaries, reverse proxying, p
 
 ## Technical toolkit
 
-![Python](https://img.shields.io/badge/Python-374151?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-374151?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-374151?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-374151?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-374151?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-374151?style=flat-square)
-
-| Area | Tools used in professional or portfolio work |
-| --- | --- |
-| Backend | Python, FastAPI, SQLAlchemy, Pydantic, Alembic; Node.js, TypeScript, NestJS |
-| Data | PostgreSQL, MySQL, MongoDB, Firebird, Redis |
-| Messaging | RabbitMQ, Amazon SQS, Amazon SNS |
-| Cloud and delivery | AWS, Terraform, Linux, Docker, Docker Compose, Nginx, Traefik, GitHub Actions, CI/CD, GHCR |
-| Observability | CloudWatch and CloudTrail for AWS operations and auditing; Prometheus, Grafana, OpenTelemetry, Loki, and Tempo in portfolio projects |
-| Security | JWT, RBAC, mTLS, IAM roles, and least privilege |
+| Area | Technologies | Tools used in professional or portfolio work |
+| --- | --- | --- |
+| **Backend** | <img alt="Python" title="Python" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"> <img alt="FastAPI" title="FastAPI" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"> <img alt="SQLAlchemy" title="SQLAlchemy" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg"> <img alt="Pydantic" align="middle" height="22" src="https://img.shields.io/badge/Pydantic-24292f?style=flat-square&amp;logo=pydantic&amp;logoColor=E92063"> <img alt="Node.js" title="Node.js" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"> <img alt="TypeScript" title="TypeScript" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"> <img alt="NestJS" title="NestJS" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg"> | Python, FastAPI, SQLAlchemy, Pydantic, Alembic; Node.js, TypeScript, NestJS |
+| **Databases** | <img alt="PostgreSQL" title="PostgreSQL" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"> <img alt="MySQL" title="MySQL" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"> <img alt="MongoDB" title="MongoDB" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"> <img alt="Redis" title="Redis" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"> | PostgreSQL, MySQL, MongoDB, Firebird, Redis |
+| **Messaging** | <img alt="RabbitMQ" title="RabbitMQ" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg"> | RabbitMQ, Amazon SQS, Amazon SNS |
+| **Cloud** | <img alt="AWS" title="AWS" width="26" height="26" align="middle" src="https://skillicons.dev/icons?i=aws"> <img alt="Terraform" title="Terraform" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg"> <img alt="Linux" title="Linux" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"> | AWS, Terraform, Linux, infrastructure as code |
+| **DevOps** | <img alt="Docker" title="Docker" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"> <img alt="GitHub Actions" title="GitHub Actions" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg"> <img alt="Nginx" title="Nginx" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg"> <img alt="Traefik" title="Traefik" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/traefikproxy/traefikproxy-original.svg"> | Docker, Docker Compose, Nginx, Traefik, GitHub Actions, CI/CD, GHCR |
+| **Observability** | <img alt="Prometheus" title="Prometheus" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg"> <img alt="Grafana" title="Grafana" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg"> <img alt="OpenTelemetry" title="OpenTelemetry" width="26" height="26" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opentelemetry/opentelemetry-original.svg"> | CloudWatch and CloudTrail for AWS operations and auditing; Prometheus, Grafana, OpenTelemetry, Loki, and Tempo in portfolio projects |
+| **Security** | <img alt="JWT" height="22" align="middle" src="https://img.shields.io/badge/JWT-24292f?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white"> | JWT, RBAC, mTLS, IAM roles, and least privilege |
 
 **Engineering practices:** versioned database migrations, automated tests, recoverable background processing, reproducible builds, infrastructure as code, and validation before rollout.
 
 **Learning focus:** distributed-systems design and reliability testing under failure.
+
+## GitHub at a glance
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Matheus-TecDev&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark">
+  <img alt="GitHub statistics for Matheus Freire" width="410" align="top" src="https://github-readme-stats.vercel.app/api?username=Matheus-TecDev&amp;show_icons=true&amp;hide_rank=true">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Matheus-TecDev&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark">
+  <img alt="Most-used languages across public repositories" width="335" align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-TecDev&amp;layout=compact&amp;langs_count=6">
+</picture>
+</p>
+
+<sub>Language shares reflect code in public repositories, not proficiency or time spent. See the native <a href="https://github.com/Matheus-TecDev#contribution-activity">GitHub contribution activity</a> for the timeline.</sub>
