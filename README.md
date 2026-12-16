@@ -84,4 +84,4 @@ A sanitized, documentation-only study of network boundaries, reverse proxying, p
 </picture>
 </p>
 
-<sub>Language shares reflect code in public repositories, not proficiency or time spent. See the native <a href="https://github.com/Matheus-TecDev#contribution-activity">GitHub contribution activity</a> for the timeline.</sub>
+<sub>Language shares reflect code in public repositories, not proficiency or time spent. See the native <a href="https://github.com/Matheus-TecDev#js-contribution-activity-description">GitHub contribution activity</a> for the timeline.</sub>
